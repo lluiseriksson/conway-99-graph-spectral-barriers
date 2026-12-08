@@ -1,0 +1,9 @@
+{
+  "all_fail_integrality": true,
+  "deficit_2_gap_delta1": 1,
+  "deficit_2_gap_delta2": 16,
+  "id": "C15",
+  "non_63_divisors_checked": 44,
+  "odd_k_2v_impossibility": true,
+  "title": "Adversarial Non-Even Degree, Non-Divisor-63, & |E|=692 Refutations"
+}

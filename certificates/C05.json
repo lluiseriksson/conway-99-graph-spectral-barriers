@@ -1,0 +1,143 @@
+{
+  "deficit4_partitions": [
+    [
+      4
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "deficit_table": [
+    {
+      "deg": 13,
+      "delta": 1,
+      "gap": 1,
+      "max_2path_supply": 169,
+      "mu2_demand": 170,
+      "non_neighbors": 85
+    },
+    {
+      "deg": 12,
+      "delta": 2,
+      "gap": 16,
+      "max_2path_supply": 156,
+      "mu2_demand": 172,
+      "non_neighbors": 86
+    },
+    {
+      "deg": 11,
+      "delta": 3,
+      "gap": 31,
+      "max_2path_supply": 143,
+      "mu2_demand": 174,
+      "non_neighbors": 87
+    },
+    {
+      "deg": 10,
+      "delta": 4,
+      "gap": 46,
+      "max_2path_supply": 130,
+      "mu2_demand": 176,
+      "non_neighbors": 88
+    },
+    {
+      "deg": 9,
+      "delta": 5,
+      "gap": 61,
+      "max_2path_supply": 117,
+      "mu2_demand": 178,
+      "non_neighbors": 89
+    },
+    {
+      "deg": 8,
+      "delta": 6,
+      "gap": 76,
+      "max_2path_supply": 104,
+      "mu2_demand": 180,
+      "non_neighbors": 90
+    },
+    {
+      "deg": 7,
+      "delta": 7,
+      "gap": 91,
+      "max_2path_supply": 91,
+      "mu2_demand": 182,
+      "non_neighbors": 91
+    },
+    {
+      "deg": 6,
+      "delta": 8,
+      "gap": 106,
+      "max_2path_supply": 78,
+      "mu2_demand": 184,
+      "non_neighbors": 92
+    },
+    {
+      "deg": 5,
+      "delta": 9,
+      "gap": 121,
+      "max_2path_supply": 65,
+      "mu2_demand": 186,
+      "non_neighbors": 93
+    },
+    {
+      "deg": 4,
+      "delta": 10,
+      "gap": 136,
+      "max_2path_supply": 52,
+      "mu2_demand": 188,
+      "non_neighbors": 94
+    },
+    {
+      "deg": 3,
+      "delta": 11,
+      "gap": 151,
+      "max_2path_supply": 39,
+      "mu2_demand": 190,
+      "non_neighbors": 95
+    },
+    {
+      "deg": 2,
+      "delta": 12,
+      "gap": 166,
+      "max_2path_supply": 26,
+      "mu2_demand": 192,
+      "non_neighbors": 96
+    },
+    {
+      "deg": 1,
+      "delta": 13,
+      "gap": 181,
+      "max_2path_supply": 13,
+      "mu2_demand": 194,
+      "non_neighbors": 97
+    },
+    {
+      "deg": 0,
+      "delta": 14,
+      "gap": 196,
+      "max_2path_supply": 0,
+      "mu2_demand": 196,
+      "non_neighbors": 98
+    }
+  ],
+  "id": "C05",
+  "max_two_paths_budget_691": 9011,
+  "title": "Conway99Graph.R1.H2.R1.H2 (|E|=691) Local 2-Path Deficit Gaps & Partitions"
+}

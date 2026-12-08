@@ -1,0 +1,54 @@
+{
+  "exact_srg99_2paths": 9009,
+  "id": "C11",
+  "partition_slacks": [
+    {
+      "budget": 9011,
+      "partition": [
+        4
+      ],
+      "slack": 48,
+      "sum_c_deg_2": 8963
+    },
+    {
+      "budget": 9011,
+      "partition": [
+        3,
+        1
+      ],
+      "slack": 51,
+      "sum_c_deg_2": 8960
+    },
+    {
+      "budget": 9011,
+      "partition": [
+        2,
+        2
+      ],
+      "slack": 52,
+      "sum_c_deg_2": 8959
+    },
+    {
+      "budget": 9011,
+      "partition": [
+        2,
+        1,
+        1
+      ],
+      "slack": 53,
+      "sum_c_deg_2": 8958
+    },
+    {
+      "budget": 9011,
+      "partition": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "slack": 54,
+      "sum_c_deg_2": 8957
+    }
+  ],
+  "title": "Exact 2-Path Conservation (9009) & Deficit-691 Slack Matrix"
+}

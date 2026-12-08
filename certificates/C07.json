@@ -1,0 +1,56 @@
+{
+  "id": "C07",
+  "spectral_bounds": [
+    {
+      "chi_lower_ceil": 3,
+      "hoffman_alpha_den": 1,
+      "hoffman_alpha_num": 3,
+      "hoffman_ratio_chi_den": 1,
+      "hoffman_ratio_chi_num": 3,
+      "k": 4,
+      "max_clique": 3,
+      "v": 9
+    },
+    {
+      "chi_lower_ceil": 5,
+      "hoffman_alpha_den": 1,
+      "hoffman_alpha_num": 22,
+      "hoffman_ratio_chi_den": 2,
+      "hoffman_ratio_chi_num": 9,
+      "k": 14,
+      "max_clique": 3,
+      "v": 99
+    },
+    {
+      "chi_lower_ceil": 6,
+      "hoffman_alpha_den": 1,
+      "hoffman_alpha_num": 45,
+      "hoffman_ratio_chi_den": 5,
+      "hoffman_ratio_chi_num": 27,
+      "k": 22,
+      "max_clique": 3,
+      "v": 243
+    },
+    {
+      "chi_lower_ceil": 12,
+      "hoffman_alpha_den": 1,
+      "hoffman_alpha_num": 561,
+      "hoffman_ratio_chi_den": 11,
+      "hoffman_ratio_chi_num": 123,
+      "k": 112,
+      "max_clique": 3,
+      "v": 6273
+    },
+    {
+      "chi_lower_ceil": 33,
+      "hoffman_alpha_den": 1,
+      "hoffman_alpha_num": 15408,
+      "hoffman_ratio_chi_den": 16,
+      "hoffman_ratio_chi_num": 513,
+      "k": 994,
+      "max_clique": 3,
+      "v": 494019
+    }
+  ],
+  "title": "Hoffman Coclique Ceilings, Lovasz Theta, & Chromatic Floors (omega=3)"
+}

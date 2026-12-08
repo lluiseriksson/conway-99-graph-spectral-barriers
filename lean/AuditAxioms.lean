@@ -1,0 +1,39 @@
+import Conway99Spectral
+import Conway99Certs
+
+#print axioms Conway99Spectral.srg_two_path_eq
+#print axioms Conway99Spectral.srg_degree_even
+#print axioms Conway99Spectral.srg_order_from_half_deg
+#print axioms Conway99Spectral.srg_conference_unique_v9
+#print axioms Conway99Spectral.srg_discriminant_triangular
+#print axioms Conway99Spectral.sixty_four_mul_t_t_sub_two
+#print axioms Conway99Spectral.srg_multiplicity_forces_dvd_63
+#print axioms Conway99Spectral.srg_mult_formula
+#print axioms Conway99Spectral.conway99_spectral_identities
+#print axioms Conway99Spectral.conway99_eigen_roots
+#print axioms Conway99Spectral.conway99_hoffman_coclique_22
+#print axioms Conway99Spectral.golay243_sphere_packing
+#print axioms Conway99Spectral.golay243_spectral_identities
+#print axioms Conway99Spectral.conway99_691_degree_sum
+#print axioms Conway99Spectral.r1_h2_supply_lt_demand
+#print axioms Conway99Spectral.r1_h2_exact_gap_formula
+#print axioms Conway99Spectral.r1_h2_pigeonhole_mu_lt_2
+#print axioms Conway99Spectral.conway99_691_triangle_cap
+#print axioms Conway99Spectral.conway99_edge_shell_partition
+
+#print axioms Conway99Certs.cert01_odd_divisors_of_63
+#print axioms Conway99Certs.cert02_conway99_spectra_and_hoffman
+#print axioms Conway99Certs.cert03_golay243_spectra_and_hoffman
+#print axioms Conway99Certs.cert04_k3xk3_exhaustive_srg
+#print axioms Conway99Certs.cert05_k3xk3_deficit_admissible_witness
+#print axioms Conway99Certs.cert06_conway99_all_deficits_fail_mu2
+#print axioms Conway99Certs.cert07_deficit4_all_5_partitions
+#print axioms Conway99Certs.cert08_conway99_shell_and_n2_counts
+#print axioms Conway99Certs.cert09_two_path_budget_691
+#print axioms Conway99Certs.cert10_krein_and_absolute_bounds_all5
+#print axioms Conway99Certs.cert11_small_t_gap_3_to_6_blocked
+#print axioms Conway99Certs.cert12_symmetry_modulus_constraints
+#print axioms Conway99Certs.cert13_spectral_moments_1_to_5
+#print axioms Conway99Certs.cert14_windmill_neighborhood_edges
+#print axioms Conway99Certs.cert15_non_prime_power_gap
+#print axioms Conway99Certs.cert16_universal_summary_bounds

@@ -1,0 +1,19 @@
+{
+  "direct_traces_2_3_4": [
+    5346,
+    5346,
+    336798
+  ],
+  "edges": 2673,
+  "id": "C02",
+  "lambda_values": [
+    1
+  ],
+  "mu_values": [
+    2
+  ],
+  "pairs_checked": 29403,
+  "title": "Full Exact 243-Vertex 29,403-Pair & Trace Audit of Ternary Golay srg(243,22,1,2)",
+  "triangles": 891,
+  "vertices": 243
+}

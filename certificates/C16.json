@@ -1,0 +1,27 @@
+{
+  "ast_purity": {
+    "ast_clean": true,
+    "ast_div": 0,
+    "file": "verify_conway99.py",
+    "float_calls": 0,
+    "float_literals": 0,
+    "math_imports": 0
+  },
+  "id": "C16",
+  "key_invariants": {
+    "conway99_c4_count": 2079,
+    "conway99_greedy_seed_final_edges": 535,
+    "golay243_verified_pairs": 29403,
+    "surviving_m63_orders": [
+      3,
+      9,
+      99,
+      243,
+      6273,
+      494019
+    ],
+    "z11_max_orbit_deg": 2
+  },
+  "title": "Conway 99-Graph Spectral & Algebraic Barriers Summary Registry",
+  "total_certificates": 16
+}

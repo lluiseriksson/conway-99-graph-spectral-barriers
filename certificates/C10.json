@@ -1,0 +1,9 @@
+{
+  "final_edges": 535,
+  "greedy_internal_n2_edges_added": 346,
+  "id": "C10",
+  "missing_edges_to_693": 158,
+  "seed_edges_closed_plus_cross": 189,
+  "title": "Exact Conway99 N[0]+N2(0) Deterministic Completion Ceiling Audit",
+  "total_degree_deficit": 316
+}

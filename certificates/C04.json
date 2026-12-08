@@ -1,0 +1,17 @@
+{
+  "edge_shells": [
+    21,
+    168,
+    504
+  ],
+  "id": "C04",
+  "n2_vertices_per_pair": 4,
+  "title": "Conway99 Closed Neighborhood N[x] & N2(x) Bipartite 2-Design Partition",
+  "total_edges": 693,
+  "triangle_pairs_in_nx": 21,
+  "vertex_shells": [
+    1,
+    14,
+    84
+  ]
+}

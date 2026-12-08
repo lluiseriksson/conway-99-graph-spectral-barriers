@@ -1,0 +1,60 @@
+{
+  "id": "C13",
+  "seidel_tables": [
+    {
+      "name": "K3xK3",
+      "seidel_eigs": [
+        [
+          0,
+          1
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "tr_S2": 72
+    },
+    {
+      "name": "Conway99",
+      "seidel_eigs": [
+        [
+          70,
+          1
+        ],
+        [
+          -7,
+          54
+        ],
+        [
+          7,
+          44
+        ]
+      ],
+      "tr_S2": 9702
+    },
+    {
+      "name": "Golay243",
+      "seidel_eigs": [
+        [
+          198,
+          1
+        ],
+        [
+          -9,
+          132
+        ],
+        [
+          9,
+          110
+        ]
+      ],
+      "tr_S2": 58806
+    }
+  ],
+  "title": "Exact Seidel Matrix (J - I - 2A) Equiangular Spectra"
+}

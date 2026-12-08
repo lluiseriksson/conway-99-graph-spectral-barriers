@@ -1,0 +1,51 @@
+{
+  "candidates": [
+    {
+      "abs_f_slack": 5,
+      "abs_g_slack": 5,
+      "k": 4,
+      "k1_slack": 3,
+      "k2_slack": 6,
+      "m": 3,
+      "v": 9
+    },
+    {
+      "abs_f_slack": 1440,
+      "abs_g_slack": 935,
+      "k": 14,
+      "k1_slack": 181,
+      "k2_slack": 118,
+      "m": 7,
+      "v": 99
+    },
+    {
+      "abs_f_slack": 8667,
+      "abs_g_slack": 5972,
+      "k": 22,
+      "k1_slack": 486,
+      "k2_slack": 333,
+      "m": 9,
+      "v": 243
+    },
+    {
+      "abs_f_slack": 5377847,
+      "abs_g_slack": 4474247,
+      "k": 112,
+      "k1_slack": 13278,
+      "k2_slack": 11031,
+      "m": 21,
+      "v": 6273
+    },
+    {
+      "abs_f_slack": 31478800050,
+      "abs_g_slack": 29549648045,
+      "k": 994,
+      "k1_slack": 1015713,
+      "k2_slack": 953406,
+      "m": 63,
+      "v": 494019
+    }
+  ],
+  "id": "C06",
+  "title": "Exact Krein Parameters & Absolute Bounds Across All 5 Non-Degenerate m | 63"
+}

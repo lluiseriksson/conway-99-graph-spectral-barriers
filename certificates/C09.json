@@ -1,0 +1,47 @@
+{
+  "id": "C09",
+  "primes": [
+    {
+      "14_mod_p": 0,
+      "99_mod_p": 1,
+      "num_allowed_F": 50,
+      "p": 2
+    },
+    {
+      "14_mod_p": 2,
+      "99_mod_p": 0,
+      "num_allowed_F": 34,
+      "p": 3
+    },
+    {
+      "14_mod_p": 4,
+      "99_mod_p": 4,
+      "num_allowed_F": 20,
+      "p": 5
+    },
+    {
+      "14_mod_p": 0,
+      "99_mod_p": 1,
+      "num_allowed_F": 15,
+      "p": 7
+    },
+    {
+      "14_mod_p": 3,
+      "99_mod_p": 0,
+      "num_allowed_F": 10,
+      "p": 11
+    },
+    {
+      "14_mod_p": 1,
+      "99_mod_p": 8,
+      "num_allowed_F": 8,
+      "p": 13
+    }
+  ],
+  "title": "Prime-Order Automorphism Sieve & Z_11 Circulant Orbit Ceiling (max_deg=2)",
+  "z11_max_internal_orbit_degree": 2,
+  "z11_valid_circulant_degrees": [
+    0,
+    2
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ast_purity": {
+    "ast_clean": true,
+    "ast_div": 0,
+    "file": "verify_conway99.py",
+    "float_calls": 0,
+    "float_literals": 0,
+    "math_imports": 0
+  },
+  "certificates": [
+    {
+      "id": "C01",
+      "sha256": "5c1769397f9418fd477edcf49157d6677c4ec9839b73bb68f3f7d1842ae9526e",
+      "title": "Exhaustive Divisibility Classification of srg(v, k, 1, 2) for t <= 1000"
+    },
+    {
+      "id": "C02",
+      "sha256": "b863308149787c9be2bf571ba70b4c607a988646d01cfeff1a2d471654697456",
+      "title": "Full Exact 243-Vertex 29,403-Pair & Trace Audit of Ternary Golay srg(243,22,1,2)"
+    },
+    {
+      "id": "C03",
+      "sha256": "7da8c3f42f33292065319f3af1b1f2260b6cf4f893c3961e0ef90b071b1e3681",
+      "title": "K_3 x K_3 Exact srg(9,4,1,2) & 2-Edge-Deficit R1.H2.R1.H2 Witness"
+    },
+    {
+      "id": "C04",
+      "sha256": "0d2750c51d75755e6e717e10083629e3eabab5fd449a329e44a043139fd059ca",
+      "title": "Conway99 Closed Neighborhood N[x] & N2(x) Bipartite 2-Design Partition"
+    },
+    {
+      "id": "C05",
+      "sha256": "cf8589059040213e31461d38c706307f4af6e31336e74c49463c244b7c3260c9",
+      "title": "Conway99Graph.R1.H2.R1.H2 (|E|=691) Local 2-Path Deficit Gaps & Partitions"
+    },
+    {
+      "id": "C06",
+      "sha256": "68bb951250f25568852d93da365b4d0e00455a820e79aae07706da0217224040",
+      "title": "Exact Krein Parameters & Absolute Bounds Across All 5 Non-Degenerate m | 63"
+    },
+    {
+      "id": "C07",
+      "sha256": "07a52387ecde8f4e951ae9972aabebf847d04f17fb4abbdd1faaadb28473b03a",
+      "title": "Hoffman Coclique Ceilings, Lovasz Theta, & Chromatic Floors (omega=3)"
+    },
+    {
+      "id": "C08",
+      "sha256": "e725cbfb01e34ed914f53e0d8da9d416e8fefc8a60a720aca2f5aad60c022e4d",
+      "title": "Exact Integer Spectral Moments tr(A^1..A^6) Across srg(v, k, 1, 2) Hierarchy"
+    },
+    {
+      "id": "C09",
+      "sha256": "0f4752487942030224f3e657889f493931c67a98ced66627c10ab02dabf29654",
+      "title": "Prime-Order Automorphism Sieve & Z_11 Circulant Orbit Ceiling (max_deg=2)"
+    },
+    {
+      "id": "C10",
+      "sha256": "60a0e39dea8dda04741a74d8afd5cc7a754be9d66214171923b262a51619d89c",
+      "title": "Exact Conway99 N[0]+N2(0) Deterministic Completion Ceiling Audit"
+    },
+    {
+      "id": "C11",
+      "sha256": "a5300d6782b59aed5178e6a8d1979d272f94e124e88b59c9278b21c357c1ebf7",
+      "title": "Exact 2-Path Conservation (9009) & Deficit-691 Slack Matrix"
+    },
+    {
+      "id": "C12",
+      "sha256": "b1893a4c4d5c7f3ad06e3f22778f324d66ca090a1e066d064d16b5c191817275",
+      "title": "Delsarte Weight-Multiplicity Duality: Dual Golay [11,5,6]_3 -> (1, 132, 110)"
+    },
+    {
+      "id": "C13",
+      "sha256": "7a26ae264c486865c0f9fb5b155e3db29c02e0bb0b846a2d56eb8bd89e3813e3",
+      "title": "Exact Seidel Matrix (J - I - 2A) Equiangular Spectra"
+    },
+    {
+      "id": "C14",
+      "sha256": "697b8e9f6b6882a63b91c061ab2f6f4b31ff6a58eea97616df5934e6eacd5b51",
+      "title": "Exact Induced 4-Cycle Partition (2079 C_4s on 99 Vertices, 13365 on 243)"
+    },
+    {
+      "id": "C15",
+      "sha256": "2c967b4f75f3ca0a83739a0432e3d316d35539d5dd5a67ce289919f9188fd8dc",
+      "title": "Adversarial Non-Even Degree, Non-Divisor-63, & |E|=692 Refutations"
+    },
+    {
+      "id": "C16",
+      "sha256": "13252ddd1b667ee72c5495b3295b6eb95bd50b3723c8b9b7414b7f9343cc8ba1",
+      "title": "Conway 99-Graph Spectral & Algebraic Barriers Summary Registry"
+    }
+  ]
+}

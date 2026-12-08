@@ -1,0 +1,10 @@
+{
+  "dual_code_size": 243,
+  "id": "C12",
+  "title": "Delsarte Weight-Multiplicity Duality: Dual Golay [11,5,6]_3 -> (1, 132, 110)",
+  "weight_distribution": {
+    "0": 1,
+    "6": 132,
+    "9": 110
+  }
+}

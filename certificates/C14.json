@@ -1,0 +1,14 @@
+{
+  "c4_counts": {
+    "Conway99": 2079,
+    "Golay243": 13365,
+    "K3xK3": 9
+  },
+  "id": "C14",
+  "non_edges": {
+    "Conway99": 4158,
+    "Golay243": 26730,
+    "K3xK3": 18
+  },
+  "title": "Exact Induced 4-Cycle Partition (2079 C_4s on 99 Vertices, 13365 on 243)"
+}

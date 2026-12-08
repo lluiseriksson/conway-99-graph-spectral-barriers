@@ -1,0 +1,97 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+
+\title{\textbf{Conway's 99-Graph Problem: Spectral Divisibility Barriers, $\mathbb{F}_3^5$ Ternary Golay Realizability, and Near-SRG Deficit Obstructions}}
+\author{Llu\'is Eriksson \\ \texttt{airr.science} \quad \textbar\quad Repository: \href{https://github.com/lluiseriksson/conway-99-graph-spectral-barriers}{\texttt{conway-99-\allowbreak graph-\allowbreak spectral-\allowbreak barriers}}}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Conway's 99-Graph Problem asks whether there exists a strongly regular graph $\mathrm{srg}(99, 14, 1, 2)$ in which every edge belongs to a unique triangle ($\lambda=1$) and every non-edge spans a unique $4$-cycle ($\mu=2$). We establish a constructive \texttt{Init}-only Lean 4.36.0 (\texttt{Conway99\allowbreak Spectral.lean} and \texttt{Conway99\allowbreak Certs.lean}: \texttt{35} audited theorems, \texttt{0 sorryAx}, \texttt{0 Classical.choice}, \texttt{0 Mathlib}) paired with an AST-pure exact-$\Z/\Q$ Python suite (\texttt{16/16} SHA-256 certificates \texttt{C01--C16}, \texttt{0} floats, \texttt{0 ast.Div}). First, we formalize the exact algebraic $63$-divisor law $64t(t-2) = m^2(m^2-2) - 63$ forcing $m \mid 63$, isolating $v \in \{3, 9, 99, 243, 6273, 494019\}$ across all $t \le 1000$. Second, we exhaustively verify all $29,403$ vertex pairs and direct walk traces $\mathrm{tr}(A^2..A^4)$ of the $243$-vertex Berlekamp--van Lint--Seidel ternary Golay Cayley graph on $\F_3^5$, confirming Delsarte duality between dual $[11,5,6]_3$ weights $(1,132,110)$ and eigenvalue multiplicities. Third, targeting the reduction leaf \texttt{Conway99Graph.\allowbreak R1.H2.\allowbreak R1.H2} ($|E|=691$, degree deficit $4$), we prove that every deficient vertex ($\delta \ge 1$) satisfies $(14-\delta)\cdot 13 < 2(84+\delta)$ with gap $15\delta - 14 \ge 1$, guaranteeing missing non-edges with $\mu(u,v) \le 1$, and benchmark $\Z_{11}$-circulant orbit caps ($\deg_{\mathrm{orb}} \le 2$) and deterministic $N_2(x)$ greedy completions.
+\end{abstract}
+
+\section{The \texorpdfstring{$m \mid 63$}{m | 63} Divisibility Classification of \texorpdfstring{$\mathrm{srg}(v,k,1,2)$}{srg(v,k,1,2)}}
+
+In any $\mathrm{srg}(v,k,1,2)$ with $k \ge 2$ and $v \ge k+1$, counting $2$-paths from a fixed vertex yields $k(k-2) = 2(v - k - 1)$, i.e., $2v = k^2 + 2$ (\texttt{srg\_\allowbreak two\_\allowbreak path\_\allowbreak eq}). Parity forces $k = 2t$ even (\texttt{srg\_\allowbreak degree\_\allowbreak even}) and $v = 2t^2 + 1$. When the conference condition $v = 2k+1$ holds, $t=2$ is unique, giving $K_3 \square K_3 = \mathrm{srg}(9,4,1,2)$ (\texttt{srg\_\allowbreak conference\_\allowbreak unique\_\allowbreak v9}). Otherwise, eigenvalue integrality demands $4k - 7 = 8t - 7 = m^2$ for an odd square $m = 2u+1$, yielding $t = u(u+1)/2 + 1$.
+
+\begin{theorem}[Constructive Conway--Berlekamp--Seidel 63-Divisor Law]
+Let $t, m \in \Z$ satisfy $8t = m^2 + 7$ (\texttt{sixty\_\allowbreak four\_\allowbreak mul\_\allowbreak t\_\allowbreak t\_\allowbreak sub\_\allowbreak two}). Then
+\[
+64 t(t-2) = m^2(m^2 - 2) - 63.
+\]
+Consequently, integer eigenvalue multiplicity $m \mid t(t-2)$ implies $m \mid 63$ (\texttt{srg\_\allowbreak multiplicity\_\allowbreak forces\_\allowbreak dvd\_\allowbreak 63}), leaving strictly $m \in \{1, 3, 7, 9, 21, 63\}$ and orders $v \in \{3, 9, 99, 243, 6273, 494019\}$.
+\end{theorem}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_m63_classification_and_shells.png}
+\caption{Left (\texttt{C01}): All six odd divisors $m \mid 63$ surviving $\mathrm{srg}(v, 2t, 1, 2)$ integrality up to $t=1000$. Right (\texttt{C04}): Exact edge-shell decomposition of $\mathrm{srg}(99, 14, 1, 2)$ around any vertex $x$, partitioning $693$ edges into $21$ in $N[x]$ ($7K_2$ windmill), $168$ cross-edges, and $504$ internal edges inside the $12$-regular $84$-vertex subgraph $N_2(x)$.}
+\label{fig:m63shells}
+\end{figure}
+
+Exhaustive verification in \texttt{C06} (\texttt{cert10}) confirms that all five non-degenerate candidates $m \in \{3, 7, 9, 21, 63\}$ satisfy both Krein inequalities $q_{11}^1 \ge 0$, $q_{22}^2 \ge 0$ and both absolute bounds $v \le \binom{f+2}{2}-1$, $v \le \binom{g+2}{2}-1$. At $v=99$, the spectrum $\{14^{(1)}, 3^{(54)}, (-4)^{(44)}\}$ gives exact Hoffman coclique ceiling $\alpha(G) \le 99\cdot 4/(14+4) = 22$ (\texttt{conway99\_\allowbreak hoffman\_\allowbreak coclique\_\allowbreak 22}), chromatic floor $\chi(G) \ge 5$, clique ceiling $\omega(G)=3$, and $2079$ induced $4$-cycles (\texttt{C14}).
+
+\section{Ternary Golay \texorpdfstring{$\F_3^5$}{F\_3\textasciicircum 5} Realizability vs \texorpdfstring{$v=99$}{v=99} Obstructions}
+
+Unlike $v = 9 = 3^2$ and $v = 243 = 3^5$, Conway's order $v = 99 = 9 \cdot 11$ is not a prime power ($81 < 99 < 243$, \texttt{cert15}). For $v = 243$, the perfect $[11, 6, 5]_3$ ternary Golay code realizes Hamming sphere-packing equality $1 + 2\cdot 11 + 4\binom{11}{2} = 243$ (\texttt{golay243\_\allowbreak sphere\_\allowbreak packing}). Using the explicit $5\times 11$ parity-check matrix on $\F_3^5$, certificate \texttt{C02} audits all $29,403$ vertex pairs, confirming $\lambda = 1$ across all $2,673$ edges, $\mu = 2$ across all non-edges, and exact walk traces $\mathrm{tr}(A^2, A^3, A^4) = [5346, 5346, 336798]$ ($891$ triangles).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_golay_duality_and_hoffman.png}
+\caption{Left (\texttt{C12}): Exact Delsarte weight-multiplicity duality between the $[11,5,6]_3$ dual ternary Golay code weights $\{0^1, 6^{132}, 9^{110}\}$ and $\mathrm{srg}(243, 22, 1, 2)$ eigenspaces. Right (\texttt{C07}): Hoffman coclique bounds across the surviving $m \mid 63$ spectrum.}
+\label{fig:golay}
+\end{figure}
+
+Figure~\ref{fig:golay} displays the exact Delsarte duality (\texttt{C12}) and Hoffman thresholds (\texttt{C07}). Meanwhile, an exhaustive search over all $2^5 = 32$ symmetric generator subsets inside a $\Z_{11}$-orbit (\texttt{C09}) shows that $\lambda \le 1$ caps internal orbit degree at $2$ ($\deg_{\mathrm{orb}} \le 2$), and a deterministic completion from the exact $189$-edge $N[0] + N_2(0)$ shell stalls short of $693$ (\texttt{C10}).
+
+\section{Near-Conway \texorpdfstring{$691$}{691}-Edge Deficit Laws (\texorpdfstring{\texttt{Conway99Graph.R1.H2.R1.H2}}{R1.H2.R1.H2})}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig2_deficit_691_and_partitions.png}
+\caption{Left (\texttt{C05}): Exact $2$-path supply $(14-\delta)\cdot 13$ vs.\ $\mu \ge 2$ demand $2(84+\delta)$ showing the universal shortfall $15\delta - 14 \ge 1$. Right (\texttt{C11}): Global $2$-path budget slack $9011 - \sum \binom{\deg(x)}{2}$ across all five degree-deficit partitions of $\sum \delta_i = 4$ ($|E|=691$).}
+\label{fig:deficit}
+\end{figure}
+
+In the reduction step \texttt{Conway99Graph.\allowbreak R1.H2.\allowbreak R1.H2}, a $99$-vertex graph satisfies $\deg(x) \le 14$, $\lambda \le 1$, $\mu \le 2$, and $|E| = 691$ ($\sum_x (14 - \deg(x)) = 4$). Theorem~\texttt{conway99\_\allowbreak 691\_\allowbreak triangle\_\allowbreak cap} caps total triangles at $T \le 230 < 231$. Crucially, for any deficient vertex $u$ with $\deg(u) = 14 - \delta$ ($1 \le \delta \le 14$), theorem \texttt{r1\_\allowbreak h2\_\allowbreak supply\_\allowbreak lt\_\allowbreak demand} proves
+\[
+(14 - \delta)\cdot 13 + 1 \le 2(84 + \delta), \qquad \text{with exact gap } 15\delta - 14 \ge 1
+\]
+(Figure~\ref{fig:deficit}), forcing at least one non-neighbor $v$ with $|N(u) \cap N(v)| \le 1$ (\texttt{r1\_\allowbreak h2\_\allowbreak pigeonhole\_\allowbreak mu\_\allowbreak lt\_\allowbreak 2}). Admissible edge-addition verification (\texttt{cert05}, \texttt{C03}) confirms this exact non-edge witness behavior on the $2$-edge-deficit $K_3 \square K_3$ model ($16$ edges).
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Artifact Layer & Scope & Metric / Count & Axiom / Float Audit & Status \\
+\midrule
+\texttt{Conway99Spectral.lean} & Divisibility, Golay, \texttt{R1.H2} & 19 universal thms & \texttt{0 Classical.choice}, \texttt{0 sorryAx} & Verified \\
+\texttt{Conway99Certs.lean} & Kernel \texttt{decide} & 16 certificates & \texttt{0 axioms}, \texttt{0 Mathlib} & Verified \\
+\texttt{verify\_conway99.py} & Exact $\Z/\Q$, $\F_3^5$, $\Z_{11}$ & \texttt{C01--C16} SHA-256 & \texttt{0} floats, \texttt{0 ast.Div} & Verified \\
+\texttt{test\_adversarial.py} & \texttt{pytest} suite & 64 checks & Perturbation \& AST clean & Verified \\
+\bottomrule
+\end{tabular}
+\caption{Verification ledger for \texttt{conway-99-graph-spectral-barriers} on OVH Limburgo.}
+\label{tab:ledger}
+\end{table}
+
+\end{document}
